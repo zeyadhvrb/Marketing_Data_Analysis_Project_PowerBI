@@ -1,119 +1,49 @@
-# 📊 Marketing Data Analysis Project | Power BI
+# Marketing Data Analysis - Power BI
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
-![Period](https://img.shields.io/badge/Period-2011--2013-blue?style=for-the-badge)
+A multi-page Power BI report on three years of marketing and sales data (2011-2013): financial performance, sales channels, regional growth and marketing efficiency, built for someone who has two minutes and needs the numbers that matter.
 
-> A comprehensive **multi-page Power BI report** analyzing financial performance, sales channels, regional growth, and marketing efficiency across a 3-year period (2011–2013). Built to deliver executive-level insights through clean, interactive visuals.
+![Report preview](preview.png)
 
----
-
-## 🖼️ Dashboard Preview
-
-| Profitability Overview | Channel Analysis | Global Sales |
-|---|---|---|
-| ![slide2](assets/slide2.png) | ![slide3](assets/slide3.png) | ![slide6](assets/slide6.png) |
-
----
-
-## 📌 Project Highlights
+## The numbers in the report
 
 | Metric | Value |
-|---|---|
-| 💰 Total Sales (2013) | **$2.55 Billion** |
-| 📈 Profit Margin | **56.93%** |
-| 🏆 Profit vs Target | **227.7% Achievement** |
-| 🌍 Total Global Sales | **$8.34 Billion** |
-| 📦 Units Sold | **14 Million** |
-| 🔁 Return Rate | **1.13%** |
+| --- | --- |
+| Total sales (2013) | $2.55B |
+| Profit margin | 56.93% |
+| Profit against target | 227.7% |
+| Total global sales, 3 years | $8.34B |
+| Units sold | 14M |
+| Return rate | 1.13% |
 
----
+## The pages
 
-## 📂 Report Pages
+1. Cover: the strategic view, 2011-2013
+2. Profitability overview: profit against target, and which channel leads
+3. Sales by channel: store against online and reseller
+4. Monthly sales trend: the peak month and the Q4 decline
+5. Target achievement: profit, units and cost against their targets
+6. Global sales map: which countries carry the revenue
+7. Historical revenue: the three-year growth
+8. Sub-category sales: which product lines drive the revenue
+9. Promotion tracking: which promotions hit their target and which did not
+10. Marketing clicks: click volume and the change between periods
+11. Strategic recommendations: the action plan for the following year
 
-| # | Page Title | Key Insight |
-|---|---|---|
-| 1 | **Cover** | Strategic overview 2011–2013 |
-| 2 | **Profitability Overview** | $1.45bn profit with 56.93% margin; Store channel leads |
-| 3 | **Sales by Channel** | Store dominates at ~$2bn; top performing store locations |
-| 4 | **Monthly Sales Trend** | Peak at $234M in May 2013; Q4 seasonal decline to $179M |
-| 5 | **Target Achievement** | Profit at 227.7%, Units at 111.1%, Cost at 103.5% |
-| 6 | **Global Sales Map** | USA leads at 57.54%, followed by China (12.75%) |
-| 7 | **Historical Revenue** | Steady growth: $308M → $358M → $397M (2011–2013) |
-| 8 | **Sub-Category Sales** | Digital SLR Cameras & Projectors are top revenue drivers |
-| 9 | **Promotion Tracking** | Monthly achievement trend; 3 targets under — realignment needed |
-| 10 | **Marketing Clicks** | 5M clicks in Period 1; 46.91% variance vs Period 2 |
-| 11 | **Strategic Recommendations** | 2014 action plan across 4 dimensions |
+## Files
 
----
+- `Business_Performance_Analysis_Presentation.pdf`: a presentation of the report, the easiest way to read it without Power BI.
+- `preview.png`: the report as it looks in Power BI.
 
-## 🔍 Key Business Insights
+## How it was built
 
-### 💹 Financial Performance
-- Profit of **$1.45bn** crushed the $0.64bn target by **227.7%**
-- Profit margin of **56.93%** reflects strong pricing strategy and cost control
-- Consistent revenue growth of ~**16% CAGR** from 2011 to 2013
+1. The data was cleaned in SQL before it went near Power BI: duplicates removed, missing values handled, formats standardised, and the tables prepared for analysis.
+2. The measures were written in DAX: the profit and margin figures, the target comparisons and the period-to-period changes.
+3. The report layout was designed in Figma first, so the pages had a fixed structure instead of growing chart by chart.
 
-### 🛍️ Sales Channels
-- **Store channel** accounts for the majority of revenue (~$2bn)
-- Online and Reseller channels show growth potential
-- Top store: **Contoso Amsterdam Store** at $7.52M in sales
+## Tools
 
-### 🌍 Geographic Distribution
-- **United States** dominates with 57.54% of global sales ($4.8bn)
-- **China** is the fastest-growing market at 12.75% ($1.1bn)
-- Untapped potential in Germany ($0.7bn) and France ($0.4bn)
+Power BI, DAX, SQL, Figma.
 
-### 📉 Areas for Improvement
-- Seasonal sales decline in Q4 2013 — dropped to $179M by Feb 2014
-- Monthly promotion achievement declining steadily through the year
-- Marketing click volatility (46.91% variance) signals inconsistent campaign performance
+## What I did
 
----
-
-## 🛠️ Tools & Skills Used
-
-- **Power BI Desktop** — Data modeling, DAX measures, report design
-- **DAX** — Custom KPIs, achievement %, trend calculations
-- **Data Modeling** — Star schema with fact & dimension tables
-- **UX/Design** — Clean layout with consistent color palette and card visuals
-
----
-
-## 📁 Project Structure
-
-```
-📦 Business-Performance-Analysis/
-├── 📊 BusinessPerformance.pbix       # Main Power BI file
-├── 📁 assets/                        # Dashboard screenshots
-│   ├── slide2.png
-│   ├── slide3.png
-│   └── ...
-├── 📁 data/                          # Source data (if applicable)
-│   └── sales_data.xlsx
-└── 📄 README.md
-```
-
----
-
-## 🚀 Strategic Recommendations (2014)
-
-Based on the analysis, four key actions were identified:
-
-1. **Channel Optimization** — Strengthen Store operations while scaling the Online channel to capture digital growth
-2. **Regional Expansion** — Increase investment in China and Germany to capitalize on momentum
-3. **Marketing Realignment** — Shift to data-driven, targeted promotions to stabilize Q4 performance
-4. **Operational Efficiency** — Use predictive order data to optimize inventory for high-value products
-
----
-
-## 👨‍💻 Author
-
-**Zeyad Harb**
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zeyad%20Harb-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/zeyad-harb-745a02292)
-
----
-
-## ⭐ If you found this project valuable, please give it a star!
-
-> *This project demonstrates end-to-end business intelligence reporting — from raw data to executive insights — using Power BI best practices.*
+The cleaning in SQL, the model and the measures, the Figma layout, and the eleven pages: the KPI cards, the trend lines, the channel and category breakdowns, the map, the target comparisons and the recommendations page.
